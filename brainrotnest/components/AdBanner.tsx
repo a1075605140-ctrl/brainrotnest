@@ -7,6 +7,13 @@ const ADSENSE_CLIENT = "ca-pub-7584380128560013";
 
 export type AdPlacement = "display" | "in-article" | "game-footer" | "sidebar";
 
+const DEFAULT_SLOTS: Record<AdPlacement, string> = {
+  display: "7642500800",
+  "in-article": "4028202194",
+  "game-footer": "7450929112",
+  sidebar: "7642500800",
+};
+
 const ENV_SLOTS: Record<AdPlacement, string | undefined> = {
   display: process.env.NEXT_PUBLIC_ADSENSE_SLOT_DISPLAY,
   "in-article": process.env.NEXT_PUBLIC_ADSENSE_SLOT_IN_ARTICLE,
@@ -28,9 +35,9 @@ interface AdBannerProps {
 }
 
 /**
- * Policy-compliant responsive Google AdSense container.
- * Renders nothing unless a real manual Ad Unit slot ID is configured via prop
- * or NEXT_PUBLIC_ADSENSE_SLOT_* env var (Auto Ads continues to operate via <head>).
+ * Policy-compliant responsive Google AdSense container wired to verified
+ * BrainrotNest AdSense ad units (overridable via NEXT_PUBLIC_ADSENSE_SLOT_*).
+ * Automatically collapses via CSS when Google returns data-ad-status="unfilled".
  */
 export default function AdBanner({
   placement = "display",
@@ -39,11 +46,10 @@ export default function AdBanner({
   className = "",
 }: AdBannerProps) {
   const pathname = usePathname();
-  const slotId = (slot ?? ENV_SLOTS[placement] ?? "").trim();
+  const slotId = (slot ?? ENV_SLOTS[placement] ?? DEFAULT_SLOTS[placement] ?? "").trim();
   const pushedKeyRef = useRef<string | null>(null);
 
   const isInArticle = placement === "in-article";
-  const isSidebar = placement === "sidebar";
 
   useEffect(() => {
     if (!slotId) return;
@@ -60,12 +66,10 @@ export default function AdBanner({
 
   if (!slotId) return null;
 
-  const minHeight = isSidebar ? 250 : isInArticle ? 180 : 100;
-
   return (
     <aside
       aria-label={label}
-      className={`w-full my-8 flex flex-col items-center ${className}`}
+      className={`ad-slot-wrapper w-full my-8 flex flex-col items-center ${className}`}
     >
       <span
         className="text-[10px] uppercase tracking-widest mb-1.5 select-none"
@@ -76,15 +80,14 @@ export default function AdBanner({
       <div
         key={`${pathname}-${slotId}`}
         className="w-full overflow-hidden rounded-xl flex items-center justify-center"
-        style={{
-          minHeight,
-          backgroundColor: "rgba(255,255,255,0.02)",
-          border: "1px solid rgba(255,255,255,0.06)",
-        }}
       >
         <ins
           className="adsbygoogle"
-          style={{ display: "block", width: "100%", textAlign: isInArticle ? "center" : undefined }}
+          style={{
+            display: "block",
+            width: "100%",
+            textAlign: isInArticle ? "center" : undefined,
+          }}
           data-ad-client={ADSENSE_CLIENT}
           data-ad-slot={slotId}
           data-ad-layout={isInArticle ? "in-article" : undefined}

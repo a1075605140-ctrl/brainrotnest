@@ -177,3 +177,8 @@ body {
 
 @keyframes wobble { 0%{transform:rotate(0)} 25%{transform:rotate(-5deg)} 50%{transform:rotate(5deg)} 75%{transform:rotate(-3deg)} 100%{transform:rotate(0)} }
 .animate-wobble { animation: wobble 0.4s ease-out; }
+
+/* Collapse unfilled Google AdSense slots cleanly to avoid empty boxes */
+.ad-slot-wrapper:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
+  display: none;
+}
