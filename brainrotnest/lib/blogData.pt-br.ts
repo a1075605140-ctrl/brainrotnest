@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Italian Brainrot surgiu em comunidades italianas na internet no início de 2024, quando criadores passaram a usar ferramentas de geração de imagem e vídeo por IA para produzir criaturas híbridas com nomes inventados e caóticos que soam italianos. O conteúdo se espalhou em explosão no TikTok e YouTube ao longo de 2024 e 2025, com vídeos compilação acumulando centenas de milhões de views no mundo. Em 2026, Italian Brainrot evoluiu de meme de nicho para universo de entretenimento completo — com personagens, jogos, quizzes, fan art e uma comunidade global apaixonada que continua crescendo.",
+        text: "Italian Brainrot surgiu em comunidades italianas na internet no início de 2025, quando criadores passaram a usar ferramentas de geração de imagem e vídeo por IA para produzir criaturas híbridas com nomes inventados e caóticos que soam italianos. O conteúdo se espalhou em explosão no TikTok e YouTube ao longo de 2024 e 2025, com vídeos compilação acumulando centenas de milhões de views no mundo. Em 2026, Italian Brainrot evoluiu de meme de nicho para universo de entretenimento completo — com personagens, jogos, quizzes, fan art e uma comunidade global apaixonada que continua crescendo.",
       },
       {
         type: "h2",
@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "h3",
         text: "La Vaca Saturno Satalite 🐄",
-        href: "/characters/la-vaca-saturno-satalite",
+        href: "/characters/la-vaca-saturno-saturnita",
       },
       {
         type: "p",
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Quem é o personagem italian brainrot original?",
-            a: "Bombardiro Crocodilo é o original. Foi o primeiro personagem gerado por IA a definir estética visual e humor da tendência, saindo das comunidades italianas no início de 2024. Sem ele, o universo Italian Brainrot não existiria.",
+            a: "Bombardiro Crocodilo é o original. Foi o primeiro personagem gerado por IA a definir estética visual e humor da tendência, saindo das comunidades italianas no início de 2025. Sem ele, o universo Italian Brainrot não existiria.",
           },
           {
             q: "O que é Bombardiro Crocodilo?",
@@ -553,7 +553,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Quem começou os memes Italian Brainrot?",
-            a: "Surgiram organicamente em comunidades italianas no início de 2024. Vários criadores anônimos contribuíram sem uma única pessoa responsável. A origem descentralizada faz parte do fenômeno genuíno da internet.",
+            a: "Surgiram organicamente em comunidades italianas no início de 2025. Vários criadores anônimos contribuíram sem uma única pessoa responsável. A origem descentralizada faz parte do fenômeno genuíno da internet.",
           },
           {
             q: "Por que se chama Italian Brainrot?",
@@ -600,7 +600,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Bombardiro apareceu no início de 2024 quando criadores italianos começaram a usar IA para personagens híbridos absurdos. O conceito — crocodilo fundido a bombardeiro militar com nome italiano nonsense — capturou a energia caótica que definiria a estética Italian Brainrot. O clip original da passada de bombardeio viralizou na hora, espalhando da Itália ao TikTok e YouTube em semanas. Em meados de 2024 já era o rosto de um fenômeno com centenas de milhões de views somadas.",
+        text: "Bombardiro apareceu no início de 2025 quando criadores italianos começaram a usar IA para personagens híbridos absurdos. O conceito — crocodilo fundido a bombardeiro militar com nome italiano nonsense — capturou a energia caótica que definiria a estética Italian Brainrot. O clip original da passada de bombardeio viralizou na hora, espalhando da Itália ao TikTok e YouTube em semanas. Em meados de 2024 já era o rosto de um fenômeno com centenas de milhões de views somadas.",
       },
       {
         type: "h2",
@@ -678,7 +678,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Quem criou Bombardiro Crocodilo?",
-            a: "Foi criado anonimamente por criadores italianos no início de 2024 com ferramentas de IA. Como muitos no Italian Brainrot, não há um único creditado — emergiu da energia coletiva online e viralizou organicamente.",
+            a: "Foi criado anonimamente por criadores italianos no início de 2025 com ferramentas de IA. Como muitos no Italian Brainrot, não há um único creditado — emergiu da energia coletiva online e viralizou organicamente.",
           },
           {
             q: "Bombardiro Crocodilo é o primeiro personagem Italian Brainrot?",
@@ -994,7 +994,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "h3",
         text: "La Vaca Saturno Satalite 🐄",
-        href: "/characters/la-vaca-saturno-satalite",
+        href: "/characters/la-vaca-saturno-saturnita",
       },
       {
         type: "p",

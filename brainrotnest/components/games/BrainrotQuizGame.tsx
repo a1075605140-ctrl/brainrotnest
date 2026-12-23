@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
 import Link from 'next/link'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstEmoji, burstDots, floatingText, screenFlash, confetti, glowPulse, screenShake } from '@/lib/effects'
 
 interface Question {
@@ -258,10 +258,7 @@ export default function BrainrotQuizGame() {
   const gameRef = useRef<HTMLDivElement>(null)
   const comboRef = useRef(0)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   const goToNext = useCallback(() => {
     setSelectedAnswer(null)
@@ -316,12 +313,18 @@ export default function BrainrotQuizGame() {
   useEffect(() => {
     if (gameState !== 'playing' || isAnswered) return
     if (timeLeft <= 0) {
-      comboRef.current = 0
-      setIsAnswered(true)
-      setSelectedAnswer(null)
-      setAnswers(prev => [...prev, false])
-      setTimeout(goToNext, 800)
-      return
+      let nextTimer: ReturnType<typeof setTimeout> | undefined
+      const timeoutId = window.setTimeout(() => {
+        comboRef.current = 0
+        setIsAnswered(true)
+        setSelectedAnswer(null)
+        setAnswers(prev => [...prev, false])
+        nextTimer = setTimeout(goToNext, 800)
+      }, 0)
+      return () => {
+        window.clearTimeout(timeoutId)
+        if (nextTimer) clearTimeout(nextTimer)
+      }
     }
     if (timeLeft <= 5) {
       sfx.tickUrgent()

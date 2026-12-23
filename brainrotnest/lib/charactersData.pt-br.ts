@@ -30,7 +30,7 @@ export const characters: Character[] = [
     description:
       "Bombardiro Crocodilo é o indiscutível pai fundador do caos Italian Brainrot. Nascido em algum lugar sobre os céus da Roma antiga, este temível crocodilo bombardeiro voador aterroriza o Mediterrâneo desde antes da história registrada. Seu golpe característico — bombardeio aéreo sem absolutamente nenhum aviso — fez dele a figura mais temida e, ao mesmo tempo, mais amada de todo o universo Brainrot. Não há estratégia, alvo ou motivo. Só bombardeio.\n\nApesar da natureza puramente destrutiva, Bombardiro tem uma personalidade estranhamente magnética que atrai multidões por toda a dimensão Brainrot. Outros personagens não se reúnem para ver os bombardeios por escolha — simplesmente não conseguem desviar o olhar. Cientistas do Instituto de Pesquisa Brainrot documentaram o fenômeno como \"transtorno compulsivo de espectador\", disparado apenas pelo grito de guerra dele.\n\nComo personagem original do Italian Brainrot, Bombardiro Crocodilo tem status sagrado no lore. Ele é o catalisador de tudo — a primeira peça de uma reação em cadeia de caos lindo e fora do eixo. Sem Bombardiro, não haveria Tung Tung, não haveria Ballerina, não haveria universo digno de brainrot.",
     origin:
-      "Bombardiro Crocodilo explodiu na internet no início de 2024, quando criadores de memes italianos fundiram imagens de caças militares com anatomia de crocodilo em um efeito absurdo e glorioso. A criatura resultante — parte predador máximo, parte arma aérea — capturou uma verdade universal sobre o caos que ressoou no mundo em dias. O meme se espalhou pelo TikTok e servidores Discord, gerando um universo inteiro de personagens igualmente perturbados.",
+      "Bombardiro Crocodilo explodiu na internet no início de 2025, quando criadores de memes italianos fundiram imagens de caças militares com anatomia de crocodilo em um efeito absurdo e glorioso. A criatura resultante — parte predador máximo, parte arma aérea — capturou uma verdade universal sobre o caos que ressoou no mundo em dias. O meme se espalhou pelo TikTok e servidores Discord, gerando um universo inteiro de personagens igualmente perturbados.",
     personality: ["Caótico", "Destemido", "Imprevisível", "Icônico"],
     abilities: ["Bombardeio aéreo", "Mordida de crocodilo", "Caos máximo"],
     catchphrase: "BOMBARDIRO!!!",
@@ -59,19 +59,19 @@ export const characters: Character[] = [
   {
     slug: "tralalero-tralala",
     name: "Tralalero Tralala",
-    emoji: "🎵",
-    tagline: "A ameaça melódica do universo brainrot",
+    emoji: "🦈",
+    tagline: "O tubarão de três patas usando tênis azul que iniciou tudo",
     description:
-      "Tralalero Tralala atravessa o universo Brainrot como uma música que você não consegue des-ouvir — bonita, inquietante e absolutamente devastadora para sua cognição a longo prazo. À primeira vista, esta entidade musical misteriosa parece inofensiva: uma melodia suave flutuando no ar, um tralala gentil que te chama para perto. Quando você percebe a armadilha, já é tarde. A melodia já está dentro de você.\n\nO que separa Tralalero de outros personagens Brainrot é o refinamento da ameaça. Enquanto Bombardiro bombardeia e Tung Tung bate tambor, Tralalero só canta — e isso é pior. A habilidade de plantar ouvido d’água foi classificada como tier S pela Junta de Avaliação de Ameaças Brainrot. Vítimas relatam cantarolar involuntariamente \"tralalero tralala~\" em entrevistas de emprego, funerais e audiências.\n\nApesar do dano psicológico, Tralalero Tralala é amado justamente pela calma enganosa. Num universo de gritaria e caos, ele oferece algo que quase soa pacífico — até você perceber que não teve um pensamento original em seis dias. É a arma mais elegante do Italian Brainrot: a melodia que torna a loucura bonita.",
+      "Tralalero Tralala é o lendário tubarão azul de três patas desfilando numa praia tropical com tênis esportivos azuis — amplamente reconhecido como a faísca viral que iniciou a explosão do Italian Brainrot. Combinando atletismo absurdo e um bordão sonoro hipnótico, ele domina os feeds do TikTok, jogos no Roblox e quizzes no mundo inteiro.\n\nO que separa Tralalero dos outros personagens Brainrot é a marra impecável e o poder de grude do refrão. Enquanto Bombardiro bombardeia e Tung Tung toca tambor, Tralalero dispara pela areia nos seus três tênis enquanto sua voz sintética invade sua cabeça. Classificado como tier S pela Junta de Ameaças Brainrot, fãs relatam cantarolar \"tralalero tralala\" sem parar após um único vídeo.\n\nComo o primeiro grande mascote do movimento, Tralalero Tralala segue sendo o rosto mais famoso do universo Italian Brainrot.",
     origin:
-      "Tralalero Tralala surgiu na onda Italian Brainrot de 2024 como contraponto à energia barulhenta de personagens como Bombardiro. Criadores italianos queriam algo que capturasse o caráter sedutor e repetitivo do viral — um personagem que te prende suavemente em vez de te explodir. O resultado foi uma entidade melódica cujo refrão simples espalhou mais rápido que qualquer explosão.",
-    personality: ["Musical", "Calmo de forma enganosa", "Misterioso", "Pegajoso"],
-    abilities: ["Lavagem cerebral sônica", "Armadilha melódica", "Implante de ouvido d’água"],
-    catchphrase: "Tralalero... tralala~",
+      "Tralalero Tralala viralizou no TikTok em janeiro de 2025 quando uma imagem gerada por IA de um tubarão de três patas usando tênis azuis foi combinada com uma narração robótica em italiano. O visual bizarro e a cadência viciante geraram milhões de remixes e lançaram todo o universo Italian Brainrot.",
+    personality: ["Icônico", "Atlético", "Caótico", "Pegajoso"],
+    abilities: ["Arrancada com três tênis", "Refrão hipnótico", "Marra na praia"],
+    catchphrase: "Tralalero Tralala!",
     relatedCharacters: ["ballerina-cappuccina", "lirili-larila", "bombardiro-crocodilo"],
     metaTitle: "Tralalero Tralala — Wiki de personagem Italian Brainrot",
     metaDescription:
-      "Tralalero Tralala é a ameaça melódica do Italian Brainrot. As músicas causam lavagem cerebral sônica e ouvido d’água. Lore, origem e habilidades completos.",
+      "Tralalero Tralala é o tubarão viral de três patas usando tênis azul que deu origem ao Italian Brainrot. Lore, origem e habilidades completos.",
   },
   {
     slug: "ballerina-cappuccina",
@@ -168,7 +168,7 @@ export const characters: Character[] = [
     personality: ["Esperto", "Energia de cowboy", "Rebelde", "Carismático"],
     abilities: ["Maestria do laço", "Revólver rápido", "Fuga de bandit"],
     catchphrase: "Yeehaw, estilo bandit!",
-    relatedCharacters: ["cappuccino-assassino", "brr-brr-patapim", "la-vaca-saturno-satalite"],
+    relatedCharacters: ["cappuccino-assassino", "brr-brr-patapim", "la-vaca-saturno-saturnita"],
     metaTitle: "Bobrito Bandito — Wiki de personagem Italian Brainrot",
     metaDescription:
       "Bobrito Bandito é o cowboy fora-da-lei do Italian Brainrot. Galopa rápido, rouba mais rápido e tira o chapéu no caminho. Lore, habilidades e origem.",
@@ -189,23 +189,6 @@ export const characters: Character[] = [
     metaTitle: "Frulli Frulla — Wiki de personagem Italian Brainrot",
     metaDescription:
       "Frulli Frulla é a personagem frutada e feral do Italian Brainrot. Frutada por fora, completamente fora do eixo por dentro. Lore e habilidades.",
-  },
-  {
-    slug: "la-vaca-saturno-satalite",
-    name: "La Vaca Saturno Satalite",
-    emoji: "🐄",
-    tagline: "Uma vaca. Em órbita. Não pergunte.",
-    description:
-      "La Vaca Saturno Satalite é uma vaca. Está em órbita em torno de Saturno. Não há explicação adicional disponível, nem ninguém pediu. O Instituto de Pesquisa Brainrot encerrou a investigação sobre suas origens em 2024 depois que o líder apresentou relatório de três palavras: \"simplesmente é\". Isso é amplamente aceito como a descrição mais precisa de La Vaca.\n\nDa posição orbital, La Vaca conduz o que só pode ser chamado de mugido estratégico em frequências gravitacionais. Cientistas dividem-se sobre se o Mugido Gravitacional é arma, tentativa de comunicação ou só o que acontece quando uma vaca chega ao vácuo e decide aproveitar. O efeito não é disputado: qualquer coisa na trajetória de um Mugido Gravitacional sente compulsão súbita e avassaladora de parar o que está fazendo e repensar a vida.\n\nLa Vaca Saturno Satalite representa algo profundo no Brainrot: a ideia de que escala e inevitabilidade cósmica são formas válidas de caos tão quanto explosões e tambores. Ela não tem pressa. Não se explica. Simplesmente orbita, muge de vez em quando e lembra a todos que, em algum lugar acima, há uma vaca — e ela está observando. De Saturno.",
-    origin:
-      "La Vaca Saturno Satalite surgiu na fase maximalista do Italian Brainrot, quando criadores competiam para produzir personagens mais incompreensíveis e de escala impossível. Uma vaca em órbita em torno de Saturno venceu essa competição com folga. Ressonou porque encarna o ápice da lógica Brainrot: se nada faz sentido, por que não colocar uma vaca no espaço? A pergunta não tem boa resposta. Esse é o ponto.",
-    personality: ["Cósmica", "Bovina", "Fogo lento", "Inevitável"],
-    abilities: ["Queda de satélite", "Mugido gravitacional", "Pisotear orbital"],
-    catchphrase: "MUU... da órbita.",
-    relatedCharacters: ["bobrito-bandito", "bombardiro-crocodilo", "brr-brr-patapim"],
-    metaTitle: "La Vaca Saturno Satalite — Wiki Italian Brainrot",
-    metaDescription:
-      "La Vaca Saturno Satalite é uma vaca em órbita em torno de Saturno. Não pergunte. Lore Italian Brainrot, habilidades, origem e mugido gravitacional.",
   },
   {
     slug: "trippi-troppi",
@@ -270,7 +253,7 @@ export const characters: Character[] = [
     personality: ["Frio", "Melancólico", "Andarilho"],
     abilities: ["Sopro congelante", "Armazenamento a frio", "Miragem do deserto"],
     catchphrase: "Frigo... camello...",
-    relatedCharacters: ["brr-brr-patapim", "la-vaca-saturno-satalite", "bobrito-bandito"],
+    relatedCharacters: ["brr-brr-patapim", "la-vaca-saturno-saturnita", "bobrito-bandito"],
     metaTitle: "Frigo Camello — Wiki Italian Brainrot",
     metaDescription:
       "Frigo Camello é o camelo geladeira melancólico do Italian Brainrot, vagando pela Europa de Timberland. Lore, poderes de gelo e origem.",
@@ -372,7 +355,7 @@ export const characters: Character[] = [
     personality: ["Celestial", "Etérea", "Alta"],
     abilities: ["Levitação", "Alcance celestial", "Ataques baseados no pescoço"],
     catchphrase: "Giraffa... celeste...",
-    relatedCharacters: ["la-vaca-saturno-satalite", "ballerina-cappuccina", "lirili-larila"],
+    relatedCharacters: ["la-vaca-saturno-saturnita", "ballerina-cappuccina", "lirili-larila"],
     metaTitle: "Giraffa Celeste — Wiki Italian Brainrot",
     metaDescription:
       "Giraffa Celeste é a girafa celestial flutuante do Italian Brainrot. O lore diz que ela flutua. A comunidade aceitou. Lore e habilidades.",

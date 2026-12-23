@@ -4,7 +4,10 @@ let audioCtx: AudioContext | null = null
 
 function getAudioContext(): AudioContext {
   if (!audioCtx) {
-    audioCtx = new (window.AudioContext || (window as any).webkitAudioContext)()
+    const AudioCtx =
+      window.AudioContext ||
+      (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
+    audioCtx = new AudioCtx!()
   }
   if (audioCtx.state === 'suspended') audioCtx.resume()
   return audioCtx
@@ -77,5 +80,9 @@ export const SFX = {
   enemyDeath: () => { playTone(200, 0.15, 'sawtooth', 0.15); playNoise(0.1, 0.08) },
   waveComplete: () => playSequence([{ freq: 523, delay: 0, duration: 0.12, type: 'square', volume: 0.2 }, { freq: 784, delay: 0.12, duration: 0.12, type: 'square', volume: 0.22 }, { freq: 1047, delay: 0.24, duration: 0.25, type: 'square', volume: 0.25 }]),
 }
+
+export const SILENT_SFX: typeof SFX = Object.fromEntries(
+  Object.keys(SFX).map((key) => [key, () => {}])
+) as unknown as typeof SFX
 
 export default SFX

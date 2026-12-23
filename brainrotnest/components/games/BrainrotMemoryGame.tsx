@@ -1,6 +1,6 @@
 'use client'
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstDots, floatingText, screenFlash, confetti, screenShake, pulseRing } from '@/lib/effects'
 
 const CHARACTERS = [
@@ -98,13 +98,11 @@ export default function BrainrotMemoryGame() {
   const gameRef = useRef<HTMLDivElement>(null)
   const comboRef = useRef(0)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   useEffect(() => {
-    setBestScores(loadBestScores())
+    const id = window.setTimeout(() => setBestScores(loadBestScores()), 0)
+    return () => window.clearTimeout(id)
   }, [])
 
   const startGame = useCallback(() => {
@@ -122,14 +120,16 @@ export default function BrainrotMemoryGame() {
   useEffect(() => {
     if (gameState !== 'playing') return
     if (timeLeft <= 0) {
-      sfx.gameOver()
-      if (gameRef.current) { screenFlash('rgba(239,68,68,0.2)'); screenShake(gameRef.current, 6, 300) }
-      setResultType('lose')
-      setFinalMoves(moves)
-      setFinalTime(0)
-      setFinalScore(0)
-      setGameState('result')
-      return
+      const loseTimer = window.setTimeout(() => {
+        sfx.gameOver()
+        if (gameRef.current) { screenFlash('rgba(239,68,68,0.2)'); screenShake(gameRef.current, 6, 300) }
+        setResultType('lose')
+        setFinalMoves(moves)
+        setFinalTime(0)
+        setFinalScore(0)
+        setGameState('result')
+      }, 0)
+      return () => window.clearTimeout(loseTimer)
     }
     if (timeLeft <= 5) {
       sfx.tickUrgent()
@@ -145,19 +145,22 @@ export default function BrainrotMemoryGame() {
     if (gameState !== 'playing') return
     const needed = DIFFICULTIES[difficulty].pairs
     if (matchedPairs === needed && needed > 0) {
-      const score = calcScore(timeLeft, moves)
-      saveBestScore(difficulty, score)
-      setBestScores(loadBestScores())
-      setResultType('win')
-      setFinalScore(score)
-      setFinalMoves(moves)
-      setFinalTime(DIFFICULTIES[difficulty].time - timeLeft)
-      sfx.victory()
-      if (gameRef.current) {
-        confetti(gameRef.current, 60, ['🎉','⭐','✨','🌟'])
-        screenFlash('rgba(191,255,0,0.15)')
-      }
-      setGameState('result')
+      const winTimer = window.setTimeout(() => {
+        const score = calcScore(timeLeft, moves)
+        saveBestScore(difficulty, score)
+        setBestScores(loadBestScores())
+        setResultType('win')
+        setFinalScore(score)
+        setFinalMoves(moves)
+        setFinalTime(DIFFICULTIES[difficulty].time - timeLeft)
+        sfx.victory()
+        if (gameRef.current) {
+          confetti(gameRef.current, 60, ['🎉','⭐','✨','🌟'])
+          screenFlash('rgba(191,255,0,0.15)')
+        }
+        setGameState('result')
+      }, 0)
+      return () => window.clearTimeout(winTimer)
     }
   }, [matchedPairs, difficulty, gameState, timeLeft, moves, sfx])
 

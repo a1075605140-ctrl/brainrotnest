@@ -263,7 +263,6 @@ export function translateToBrainrot(text: string, intensity: TranslationIntensit
   const words = text.split(/(\s+|[.,!?;:]+)/);
   const result: string[] = [];
 
-  let wordCount = 0;
   const replacementRate = intensity === "mild" ? 0.3 : intensity === "medium" ? 0.55 : 0.8;
 
   for (const token of words) {
@@ -280,7 +279,6 @@ export function translateToBrainrot(text: string, intensity: TranslationIntensit
       } else {
         result.push(replacement);
       }
-      wordCount++;
     } else {
       result.push(token);
     }

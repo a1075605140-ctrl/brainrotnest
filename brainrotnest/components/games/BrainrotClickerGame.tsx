@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react'
 import Link from 'next/link'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstDots, floatingText, screenFlash, confetti, glowPulse, collectFly } from '@/lib/effects'
 
 const SAVE_KEY = 'brainrotnest_clicker_save'
@@ -19,7 +19,7 @@ const CHARACTERS = [
   { id: 'bobrito', slug: 'bobrito-bandito', name: 'Bobrito Bandito', emoji: '🤠', unlockAt: 200000, description: 'Rides fast, steals faster' },
   { id: 'frulli', slug: 'frulli-frulla', name: 'Frulli Frulla', emoji: '🍓', unlockAt: 500000, description: 'Fruity but feral' },
   { id: 'brr-brr', slug: 'brr-brr-patapim', name: 'Brr Brr Patapim', emoji: '🐸', unlockAt: 1000000, description: 'Cold and cryptic' },
-  { id: 'la-vaca', slug: 'la-vaca-saturno-satalite', name: 'La Vaca Saturno', emoji: '🐄', unlockAt: 5000000, description: 'A cow. In orbit.' },
+  { id: 'la-vaca', slug: 'la-vaca-saturno-saturnita', name: 'La Vaca Saturno', emoji: '🐄', unlockAt: 5000000, description: 'A cow. In orbit.' },
   { id: 'trippi-troppi', slug: 'trippi-troppi', name: 'Trippi Troppi', emoji: '🦐', unlockAt: 8000000, description: 'King of the deep. Absolutely unhinged.' },
   { id: 'chimpanzini', slug: 'chimpanzini-bananini', name: 'Chimpanzini Bananini', emoji: '🍌', unlockAt: 15000000, description: 'Half monkey. Half banana. Fully chaotic.' },
   { id: 'bombombini', slug: 'bombombini-gusini', name: 'Bombombini Gusini', emoji: '🪿', unlockAt: 30000000, description: "Bombardiro's brother. Still explodes." },
@@ -135,10 +135,7 @@ export default function BrainrotClickerGame() {
   const eventSchedulerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   // ── Derived values ──────────────────────────────────────────────────────
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: unknown[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   const pointsPerClick = useMemo(
     () => 1 + clickUpgrades.reduce((s, u) => s + u.bonusPerClick * u.purchased, 0),
@@ -337,7 +334,6 @@ export default function BrainrotClickerGame() {
   }, [points, sfx])
 
   // ── Load game + offline earnings + daily login ────────────────────────────
-  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     try {
       const savedStr = localStorage.getItem(SAVE_KEY) || localStorage.getItem(LEGACY_SAVE_KEY)
@@ -383,7 +379,8 @@ export default function BrainrotClickerGame() {
 
     const hour = new Date().getHours()
     if (hour < 6) setTimeout(() => unlockAchievement('night-owl'), 600)
-  }, []) // intentional empty deps — runs once on mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   // ── Achievement checks driven by totalPoints (passive income path) ────────
   useEffect(() => {

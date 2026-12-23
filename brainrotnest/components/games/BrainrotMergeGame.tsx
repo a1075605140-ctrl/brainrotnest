@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
 import type { CSSProperties } from 'react'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstEmoji, burstDots, floatingText, screenFlash, confetti, pulseRing, screenShake } from '@/lib/effects'
 
 const CHARACTERS = [
@@ -201,8 +201,15 @@ const BTN: CSSProperties = {
 
 // ── component ─────────────────────────────────────────────────────────────────
 
+const INITIAL_SSR_SAFE_GRID: Grid = [
+  [1, null, null, null],
+  [null, null, 1, null],
+  [null, null, null, null],
+  [null, null, null, null],
+]
+
 export default function BrainrotMergeGame() {
-  const [grid, setGrid] = useState<Grid>(initGrid)
+  const [grid, setGrid] = useState<Grid>(INITIAL_SSR_SAFE_GRID)
   const [score, setScore] = useState(0)
   const [bestScore, setBestScore] = useState(0)
   const [gameState, setGameState] = useState<GameState>('playing')
@@ -210,10 +217,7 @@ export default function BrainrotMergeGame() {
   const [soundEnabled, setSoundEnabled] = useState(true)
   const gameRef = useRef<HTMLDivElement>(null)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   // Refs for stable event handler (avoids keyboard listener churn)
   const gridRef = useRef<Grid>(grid)
@@ -222,27 +226,31 @@ export default function BrainrotMergeGame() {
   const touchStart = useRef<{ x: number; y: number } | null>(null)
 
   // Keep refs in sync
-  gridRef.current = grid
-  gameStateRef.current = gameState
+  useEffect(() => {
+    gridRef.current = grid
+    gameStateRef.current = gameState
+  }, [grid, gameState])
 
   // Load best score from localStorage
   useEffect(() => {
-    try {
-      const s = localStorage.getItem('brainrot-merge-best')
-      if (s) setBestScore(+s)
-    } catch {}
+    const id = window.setTimeout(() => {
+      try {
+        const s = localStorage.getItem('brainrot-merge-best')
+        if (s) setBestScore(+s)
+      } catch {}
+    }, 0)
+    return () => window.clearTimeout(id)
   }, [])
 
   // Sync best score to localStorage whenever score increases
   useEffect(() => {
-    setBestScore(prev => {
-      if (score > prev) {
-        try { localStorage.setItem('brainrot-merge-best', String(score)) } catch {}
-        return score
-      }
-      return prev
-    })
-  }, [score])
+    if (score <= bestScore) return
+    const id = window.setTimeout(() => {
+      setBestScore(score)
+      try { localStorage.setItem('brainrot-merge-best', String(score)) } catch {}
+    }, 0)
+    return () => window.clearTimeout(id)
+  }, [score, bestScore])
 
   const handleMove = useCallback((dir: string) => {
     if (gameStateRef.current === 'lost' || gameStateRef.current === 'won') return

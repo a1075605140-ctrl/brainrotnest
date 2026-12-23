@@ -1,6 +1,6 @@
 'use client'
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstEmoji, floatingText, screenFlash, confetti, glowPulse, collectFly } from '@/lib/effects'
 
 interface Generator {
@@ -92,7 +92,7 @@ type BuyQty = 1 | 10 | 'max'
 export default function BrainrotIdleGame() {
   const [points, setPoints] = useState(0)
   const [totalPoints, setTotalPoints] = useState(0)
-  const [pointsPerSecond, setPointsPerSecond] = useState(0)
+  const [, setPointsPerSecond] = useState(0)
   const [generators, setGenerators] = useState<Generator[]>(INITIAL_GENERATORS)
   const [multiplier, setMultiplier] = useState(1)
   const [reachedMilestones, setReachedMilestones] = useState<number[]>([])
@@ -105,10 +105,7 @@ export default function BrainrotIdleGame() {
   const gameRef = useRef<HTMLDivElement>(null)
   const passiveTickRef = useRef(0)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   const generatorsRef = useRef(generators)
   const multiplierRef = useRef(multiplier)

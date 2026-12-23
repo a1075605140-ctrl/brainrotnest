@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Italian Brainrot originated in Italian internet communities in early 2024, when creators began using AI image and video generation tools to produce hybrid creature characters paired with chaotic, invented Italian-sounding names. The content spread explosively on TikTok and YouTube throughout 2024 and 2025, with compilation videos accumulating hundreds of millions of views globally. By 2026, Italian Brainrot has evolved from a niche meme into a full entertainment universe — complete with characters, games, quizzes, fan art, and a passionate worldwide community that continues to grow.",
+        text: "Italian Brainrot originated in Italian internet communities in early 2025, when creators began using AI image and video generation tools to produce hybrid creature characters paired with chaotic, invented Italian-sounding names. The content spread explosively on TikTok and YouTube throughout 2024 and 2025, with compilation videos accumulating hundreds of millions of views globally. By 2026, Italian Brainrot has evolved from a niche meme into a full entertainment universe — complete with characters, games, quizzes, fan art, and a passionate worldwide community that continues to grow.",
       },
       {
         type: "h2",
@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
           "Tung Tung Sahur — The relentless percussive drummer whose beats have been measured at 847 BPM and cause the legendary Tung Tung Loop",
           "Tralalero Tralala — The melodic menace whose catchy tunes cause involuntary sonic brainwashing in anyone within earshot",
           "Ballerina Cappuccina — The caffeinated ballet warrior combining classical dance technique with espresso-powered combat",
-          "Brr Brr Patapim — The mysterious cold frog entity who communicates only in untranslatable cryptic syllables",
+          "Brr Brr Patapim — The giant forest tree-primate hybrid with oversized earthquake-stomping feet",
           "Cappuccino Assassino — The silent, sophisticated coffee-sipping assassin with a 100% elimination rate and 0 decibels of operational noise",
           "Lirili Larila — The deceptively beautiful floral character whose petal storms are officially classified as weapons of chaos",
           "Bobrito Bandito — The charismatic cowboy outlaw who rides fast, steals faster, and always tips his hat on the way out",
@@ -97,7 +97,7 @@ export const blogPosts: BlogPost[] = [
             href: "/quiz/brainrot-quiz",
           },
           {
-            text: "Meet All Italian Brainrot Characters — Explore the complete 10-character roster with full lore",
+            text: "Meet All Italian Brainrot Characters — Explore the complete 21-character roster with full lore",
             href: "/characters",
           },
           {
@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "h3",
         text: "La Vaca Saturno Satalite 🐄",
-        href: "/characters/la-vaca-saturno-satalite",
+        href: "/characters/la-vaca-saturno-saturnita",
       },
       {
         type: "p",
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Who is the original Italian brainrot character?",
-            a: "Bombardiro Crocodilo is the original Italian Brainrot character. He was the first AI-generated character to define the visual aesthetic and humor of the trend, emerging from Italian internet communities in early 2024. Without Bombardiro Crocodilo, the entire Italian Brainrot universe would not exist.",
+            a: "Bombardiro Crocodilo is the original Italian Brainrot character. He was the first AI-generated character to define the visual aesthetic and humor of the trend, emerging from Italian internet communities in early 2025. Without Bombardiro Crocodilo, the entire Italian Brainrot universe would not exist.",
           },
           {
             q: "What is Bombardiro Crocodilo?",
@@ -553,7 +553,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Who started Italian Brainrot memes?",
-            a: "Italian Brainrot memes originated organically in Italian internet communities in early 2024. Multiple anonymous creators contributed characters and audio clips independently, with no single person responsible for starting the trend. The decentralized, collaborative origin is part of what makes it a genuine internet phenomenon rather than a controlled marketing campaign.",
+            a: "Italian Brainrot memes originated organically in Italian internet communities in early 2025. Multiple anonymous creators contributed characters and audio clips independently, with no single person responsible for starting the trend. The decentralized, collaborative origin is part of what makes it a genuine internet phenomenon rather than a controlled marketing campaign.",
           },
           {
             q: "Why is it called Italian Brainrot?",
@@ -600,7 +600,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Bombardiro Crocodilo first appeared in early 2024 when Italian internet creators began using AI image generation tools to produce absurd hybrid creature characters. The concept — a crocodile fused with a military bomber aircraft, given a nonsensical Italian-sounding name — captured the exact chaotic energy that would define the entire Italian Brainrot aesthetic. The original clip featuring Bombardiro's signature aerial bombing run went viral almost immediately, spreading from Italian communities to TikTok and YouTube globally within weeks. By mid-2024, Bombardiro had become the face of a viral phenomenon with hundreds of millions of combined video views.",
+        text: "Bombardiro Crocodilo first appeared in early 2025 when Italian internet creators began using AI image generation tools to produce absurd hybrid creature characters. The concept — a crocodile fused with a military bomber aircraft, given a nonsensical Italian-sounding name — captured the exact chaotic energy that would define the entire Italian Brainrot aesthetic. The original clip featuring Bombardiro's signature aerial bombing run went viral almost immediately, spreading from Italian communities to TikTok and YouTube globally within weeks. By mid-2024, Bombardiro had become the face of a viral phenomenon with hundreds of millions of combined video views.",
       },
       {
         type: "h2",
@@ -678,7 +678,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Who created Bombardiro Crocodilo?",
-            a: "Bombardiro Crocodilo was created anonymously by Italian internet creators in early 2024 using AI image generation tools. Like most Italian Brainrot characters, he has no single credited creator — he emerged from the collective creative energy of Italian online communities and went viral organically across platforms.",
+            a: "Bombardiro Crocodilo was created anonymously by Italian internet creators in early 2025 using AI image generation tools. Like most Italian Brainrot characters, he has no single credited creator — he emerged from the collective creative energy of Italian online communities and went viral organically across platforms.",
           },
           {
             q: "Is Bombardiro Crocodilo the first Italian Brainrot character?",
@@ -994,7 +994,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "h3",
         text: "La Vaca Saturno Satalite 🐄",
-        href: "/characters/la-vaca-saturno-satalite",
+        href: "/characters/la-vaca-saturno-saturnita",
       },
       {
         type: "p",

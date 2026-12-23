@@ -28,9 +28,9 @@ export const characters: Character[] = [
     emoji: "🐊",
     tagline: "The OG chaos agent of Italian Brainrot",
     description:
-      "Bombardiro Crocodilo is the undisputed founding father of Italian Brainrot chaos. Born somewhere over the skies of ancient Rome, this fearsome flying crocodile bomber has been terrorizing the Mediterranean since before recorded history. His signature move — aerial bombardment with absolutely zero warning — has made him the most feared and simultaneously beloved figure in the entire Brainrot universe. There is no strategy, no target, no reason. Just bombardment.\n\nDespite his purely destructive nature, Bombardiro possesses an oddly magnetic personality that draws crowds from across the Brainrot dimension. Other characters don't gather to watch his bombings out of choice — they simply cannot look away. Scientists in the Brainrot Research Institute have documented this phenomenon as \"compulsory spectating disorder,\" triggered solely by the sound of his war cry.\n\nAs the original Italian Brainrot character, Bombardiro Crocodilo holds sacred status in the lore. He is the catalyst who started it all — the first domino in a chain reaction of beautiful, unhinged chaos. Without Bombardiro, there would be no Tung Tung, no Ballerina, no universe worth brainfrotting over.",
+      "Bombardiro Crocodilo is the undisputed founding father of Italian Brainrot chaos. Born somewhere over the skies of ancient Rome, this fearsome flying crocodile bomber has been terrorizing the Mediterranean since before recorded history. His signature move — aerial bombardment with absolutely zero warning — has made him the most feared and simultaneously beloved figure in the entire Brainrot universe. There is no strategy, no target, no reason. Just bombardment.\n\nDespite his purely destructive nature, Bombardiro possesses an oddly magnetic personality that draws crowds from across the Brainrot dimension. Other characters don't gather to watch his bombings out of choice — they simply cannot look away. Scientists in the Brainrot Research Institute have documented this phenomenon as \"compulsory spectating disorder,\" triggered solely by the sound of his war cry.\n\nAs the original Italian Brainrot character, Bombardiro Crocodilo holds sacred status in the lore. He is the catalyst who started it all — the first domino in a chain reaction of beautiful, unhinged chaos. Without Bombardiro, there would be no Tung Tung, no Ballerina, no universe worth brainrotting over.",
     origin:
-      "Bombardiro Crocodilo erupted onto the internet in early 2024 when Italian meme creators fused imagery of military fighter jets with crocodile anatomy to absurd, glorious effect. The resulting creature — part apex predator, part aerial weapon — captured a universal truth about chaos that resonated globally within days. The meme spread across TikTok and Discord servers worldwide, spawning an entire extended universe of equally deranged characters in its wake.",
+      "Bombardiro Crocodilo erupted onto the internet in early 2025 when Italian meme creators fused imagery of military fighter jets with crocodile anatomy to absurd, glorious effect. The resulting creature — part apex predator, part aerial weapon — captured a universal truth about chaos that resonated globally within days. The meme spread across TikTok and Discord servers worldwide, spawning an entire extended universe of equally deranged characters in its wake.",
     personality: ["Chaotic", "Fearless", "Unpredictable", "Iconic"],
     abilities: ["Aerial bombardment", "Crocodile grip", "Maximum chaos"],
     catchphrase: "BOMBARDIRO!!!",
@@ -59,19 +59,19 @@ export const characters: Character[] = [
   {
     slug: "tralalero-tralala",
     name: "Tralalero Tralala",
-    emoji: "🎵",
-    tagline: "The melodic menace of the brainrot universe",
+    emoji: "🦈",
+    tagline: "The three-legged sneaker-wearing shark who started it all",
     description:
-      "Tralalero Tralala moves through the Brainrot universe like a song that you cannot un-hear — beautiful, haunting, and absolutely devastating to your long-term cognitive function. At first glance, this mysterious musical entity appears harmless: a gentle melody floating through the air, a soft tralala that beckons you closer. By the time you realize the trap, it's already too late. The melody is inside you now.\n\nWhat separates Tralalero from other Brainrot characters is the sophisticated nature of the threat. Where Bombardiro bombs and Tung Tung drums, Tralalero simply sings — and that's somehow worse. His ear-worm deployment capability has been rated S-tier by the Brainrot Threat Assessment Board. Victims report involuntarily humming \"tralalero tralala~\" during job interviews, funerals, and court proceedings.\n\nDespite the psychological damage he causes, Tralalero Tralala is beloved precisely because of his deceptive calm. In a universe of screaming chaos, he offers something that sounds almost peaceful — right up until you realize you haven't thought a single original thought in six days. He is Italian Brainrot's most elegant weapon: the melody that makes the madness beautiful.",
+      "Tralalero Tralala is the legendary three-legged great blue shark striding down a tropical beach in bright blue athletic sneakers — widely credited as the viral spark that ignited the Italian Brainrot explosion. Equal parts absurd athleticism and hypnotic audio chant, he flexes effortlessly on the shoreline while his iconic rhythmic catchphrase loops across every social feed on Earth.\n\nWhat separates Tralalero from other Brainrot characters is his effortless swagger and unstoppable ear-worm power. Where Bombardiro bombs and Tung Tung drums, Tralalero simply sprints across the sand on three laced-up kicks while his chant takes over your brain. Rated S-tier by the Brainrot Threat Assessment Board, victims report humming \"tralalero tralala\" non-stop after a single clip.\n\nAs the first true mainstream mascot of the movement, Tralalero Tralala remains the face of Italian Brainrot across TikTok, Roblox games, quizzes, and fan art worldwide.",
     origin:
-      "Tralalero Tralala emerged from the Italian Brainrot wave of 2024 as a counterpoint to the loud, bombastic energy of characters like Bombardiro. Italian meme creators wanted something that captured the seductive, repetitive nature of viral content — a character that hooks you softly rather than blasting you into submission. The result was a melodic entity whose simple, catchy tune spread faster than any explosion ever could.",
-    personality: ["Musical", "Deceptively calm", "Mysterious", "Catchy"],
-    abilities: ["Sonic brainwashing", "Melody trap", "Ear-worm deployment"],
-    catchphrase: "Tralalero... tralala~",
+      "Tralalero Tralala went viral on TikTok in January 2025 when an AI-generated image of a three-legged shark wearing blue sneakers was paired with a deadpan Italian text-to-speech voiceover. The bizarre visual and catchy cadence triggered millions of remixes and launched the entire Italian Brainrot character universe.",
+    personality: ["Iconic", "Athletic", "Chaotic", "Catchy"],
+    abilities: ["Triple-sneaker sprint", "Sonic ear-worm", "Beach flex"],
+    catchphrase: "Tralalero Tralala!",
     relatedCharacters: ["ballerina-cappuccina", "lirili-larila", "bombardiro-crocodilo"],
     metaTitle: "Tralalero Tralala — Italian Brainrot Character Wiki",
     metaDescription:
-      "Tralalero Tralala is the melodic menace of Italian Brainrot. His songs cause sonic brainwashing and ear-worm deployment. Full lore, origin, and abilities.",
+      "Tralalero Tralala is the viral three-legged shark in blue sneakers who launched Italian Brainrot. Full lore, origin, abilities, and trivia.",
   },
   {
     slug: "ballerina-cappuccina",
@@ -168,7 +168,7 @@ export const characters: Character[] = [
     personality: ["Cunning", "Cowboy energy", "Rebellious", "Charismatic"],
     abilities: ["Lasso mastery", "Quick draw", "Bandito escape"],
     catchphrase: "Yeehaw, bandito style!",
-    relatedCharacters: ["cappuccino-assassino", "brr-brr-patapim", "la-vaca-saturno-satalite"],
+    relatedCharacters: ["cappuccino-assassino", "brr-brr-patapim", "la-vaca-saturno-saturnita"],
     metaTitle: "Bobrito Bandito — Italian Brainrot Character Wiki",
     metaDescription:
       "Bobrito Bandito is Italian Brainrot's cowboy outlaw. He rides fast, steals faster, and tips his hat while doing it. Full lore, abilities, and origin story.",
@@ -189,23 +189,6 @@ export const characters: Character[] = [
     metaTitle: "Frulli Frulla — Italian Brainrot Character Wiki",
     metaDescription:
       "Frulli Frulla is the feral fruity character of Italian Brainrot. Fruity on the outside, completely unhinged on the inside. Full lore, abilities, and origin.",
-  },
-  {
-    slug: "la-vaca-saturno-satalite",
-    name: "La Vaca Saturno Satalite",
-    emoji: "🐄",
-    tagline: "A cow. In orbit. Don't question it.",
-    description:
-      "La Vaca Saturno Satalite is a cow. She is in orbit around Saturn. There is no further explanation available, nor has any explanation ever been requested. The Brainrot Research Institute closed the investigation into her origins in 2024 after the lead researcher filed a three-word report: \"it just is.\" This is generally accepted as the most accurate description of La Vaca ever produced.\n\nFrom her orbital position, La Vaca conducts what can only be described as strategic mooing at gravitational frequencies. Scientists are divided on whether the Gravitational Moo is a weapon, a communication attempt, or simply what happens when a cow reaches the vacuum of space and decides to make the most of it. What is not disputed is the effect: anything in the trajectory of a Gravitational Moo experiences a sudden, overwhelming compulsion to stop what they're doing and reconsider their life choices.\n\nLa Vaca Saturno Satalite represents something profound in the Brainrot universe: the understanding that scale and cosmic inevitability are just as valid forms of chaos as explosions and drumming. She does not hurry. She does not explain herself. She simply orbits, moos occasionally, and reminds everyone that somewhere above them, there is a cow — and she is watching. From Saturn.",
-    origin:
-      "La Vaca Saturno Satalite emerged from the maximalist phase of Italian Brainrot, when creators began competing to produce the most incomprehensible, scale-defying characters possible. A cow in orbit around Saturn won that competition by a significant margin. The character resonated because she represented the ultimate in Brainrot logic: if nothing makes sense, why not put a cow in space? There is no good answer to this question. That's the point.",
-    personality: ["Cosmic", "Bovine", "Slow burn", "Inevitable"],
-    abilities: ["Satellite crash", "Gravitational moo", "Orbital stomping"],
-    catchphrase: "MOO... from orbit.",
-    relatedCharacters: ["bobrito-bandito", "bombardiro-crocodilo", "brr-brr-patapim"],
-    metaTitle: "La Vaca Saturno Satalite — Italian Brainrot Character Wiki",
-    metaDescription:
-      "La Vaca Saturno Satalite is a cow in orbit around Saturn. Don't question it. Full Italian Brainrot lore, abilities, origin story, and gravitational moo explained.",
   },
   {
     slug: "trippi-troppi",
@@ -270,7 +253,7 @@ export const characters: Character[] = [
     personality: ["Cold", "Melancholic", "Wanderer"],
     abilities: ["Frost Breath", "Cold Storage", "Desert Mirage"],
     catchphrase: "Frigo... camello...",
-    relatedCharacters: ["brr-brr-patapim", "la-vaca-saturno-satalite", "bobrito-bandito"],
+    relatedCharacters: ["brr-brr-patapim", "la-vaca-saturno-saturnita", "bobrito-bandito"],
     metaTitle: "Frigo Camello — Italian Brainrot Character Wiki",
     metaDescription:
       "Frigo Camello is the melancholic refrigerator camel of Italian Brainrot, wandering Europe in Timberland boots. Full lore, cold abilities, and origin story.",
@@ -372,7 +355,7 @@ export const characters: Character[] = [
     personality: ["Celestial", "Ethereal", "Tall"],
     abilities: ["Levitation", "Celestial reach", "Neck-based attacks"],
     catchphrase: "Giraffa... celeste...",
-    relatedCharacters: ["la-vaca-saturno-satalite", "ballerina-cappuccina", "lirili-larila"],
+    relatedCharacters: ["la-vaca-saturno-saturnita", "ballerina-cappuccina", "lirili-larila"],
     metaTitle: "Giraffa Celeste — Italian Brainrot Character Wiki",
     metaDescription:
       "Giraffa Celeste is the floating celestial giraffe of Italian Brainrot. The lore says she floats. The community accepted this. Full lore, abilities, and origin story.",

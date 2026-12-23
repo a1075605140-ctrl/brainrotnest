@@ -1,6 +1,7 @@
 'use client'
 import { useState, useCallback, useRef, useMemo } from 'react'
-import SFX from '@/lib/sounds'
+import Link from 'next/link'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstEmoji, floatingText, screenFlash, confetti, screenShake } from '@/lib/effects'
 
 const CHARACTERS = [
@@ -59,10 +60,7 @@ export default function StealBrainrotGame() {
   const [soundEnabled, setSoundEnabled] = useState(true)
   const gameRef = useRef<HTMLDivElement>(null)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   const startGame = useCallback(() => {
     const init = initGame()
@@ -469,7 +467,7 @@ export default function StealBrainrotGame() {
           <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', marginBottom: '12px' }}>
             🧠 Which Italian Brainrot character are you?
           </p>
-          <a
+          <Link
             href="/quiz/brainrot-quiz"
             style={{
               display: 'inline-block',
@@ -484,7 +482,7 @@ export default function StealBrainrotGame() {
             }}
           >
             Take the Brainrot Quiz →
-          </a>
+          </Link>
         </div>
       </div>
     )

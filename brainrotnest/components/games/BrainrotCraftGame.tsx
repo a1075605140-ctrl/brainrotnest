@@ -1,6 +1,6 @@
 'use client'
 import { useState, useCallback, useRef, useMemo } from 'react'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { burstEmoji, burstDots, floatingText, screenFlash, confetti, pulseRing } from '@/lib/effects'
 
 interface Resource {
@@ -136,10 +136,7 @@ export default function BrainrotCraftGame() {
   const [soundEnabled, setSoundEnabled] = useState(true)
   const gameRef = useRef<HTMLDivElement>(null)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
 
   const handleGather = useCallback(
     (resourceId: string, e: React.MouseEvent<HTMLButtonElement>) => {

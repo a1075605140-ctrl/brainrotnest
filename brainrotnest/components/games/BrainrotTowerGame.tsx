@@ -1,6 +1,6 @@
 'use client'
 import { useState, useEffect, useRef, useMemo } from 'react'
-import SFX from '@/lib/sounds'
+import SFX, { SILENT_SFX } from '@/lib/sounds'
 import { floatingText, screenFlash, confetti, explosion, pulseRing, screenShake } from '@/lib/effects'
 
 const COLS = 10
@@ -106,10 +106,11 @@ export default function BrainrotTowerGame() {
   const [soundEnabled, setSoundEnabled] = useState(true)
   const gameAreaRef = useRef<HTMLDivElement>(null)
 
-  const sfx = useMemo(() => {
-    if (!soundEnabled) return new Proxy({} as typeof SFX, { get: () => (..._args: any[]) => {} })
-    return SFX
-  }, [soundEnabled])
+  const sfx = useMemo(() => (soundEnabled ? SFX : SILENT_SFX), [soundEnabled])
+  const sfxRef = useRef(sfx)
+  useEffect(() => {
+    sfxRef.current = sfx
+  }, [sfx])
 
   const gs = useRef<GS>(mkGS())
   const phaseRef = useRef<Phase>('intro')
@@ -128,7 +129,6 @@ export default function BrainrotTowerGame() {
 
   const g = gs.current
 
-  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (phase !== 'playing') {
       if (loopRef.current) clearInterval(loopRef.current)
@@ -160,13 +160,13 @@ export default function BrainrotTowerGame() {
 
       if (livesLost > 0) {
         s.lives = Math.max(0, s.lives - livesLost)
-        sfx.stolen()
+        sfxRef.current.stolen()
         screenFlash('rgba(255,0,0,0.15)')
         if (gameAreaRef.current) screenShake(gameAreaRef.current, 4, 200)
         if (s.lives <= 0) {
           phaseRef.current = 'lost'
           setPhase('lost')
-          sfx.gameOver()
+          sfxRef.current.gameOver()
           if (gameAreaRef.current) { screenFlash('rgba(239,68,68,0.3)'); screenShake(gameAreaRef.current, 12, 500) }
           setTick(t => t + 1)
           return
@@ -248,12 +248,12 @@ export default function BrainrotTowerGame() {
         floatTextsRef.current = [...floatTextsRef.current, {
           id: ++fxId.current, x: px, y: py, text: `+${ENEMY_DEFS[e.type].reward}`, born: now,
         }]
-        sfx.enemyDeath()
+        sfxRef.current.enemyDeath()
         if (gameAreaRef.current) {
           const isBoss = e.type === 3
           explosion(gameAreaRef.current, px, py, isBoss ? 'big' : 'normal')
           if (isBoss) {
-            sfx.bigScore()
+            sfxRef.current.bigScore()
             screenFlash('rgba(255,215,0,0.2)')
             screenShake(gameAreaRef.current, 5, 300)
             confetti(gameAreaRef.current, 20, ['💥','⭐','🎉'])
@@ -270,7 +270,7 @@ export default function BrainrotTowerGame() {
       // Wave complete?
       if (s.waveInProgress && !spawnQ.current.length && !s.enemies.length) {
         s.waveInProgress = false
-        sfx.waveComplete()
+        sfxRef.current.waveComplete()
         if (gameAreaRef.current) {
           confetti(gameAreaRef.current, 25, ['🎉','⭐','✨'])
           floatingText(gameAreaRef.current, COLS * TILE / 2, ROWS * TILE / 2, 'WAVE CLEAR!', '#4ade80', 28)
@@ -278,7 +278,7 @@ export default function BrainrotTowerGame() {
         if (s.wave >= WAVES.length) {
           phaseRef.current = 'won'
           setPhase('won')
-          sfx.victory()
+          sfxRef.current.victory()
           if (gameAreaRef.current) { confetti(gameAreaRef.current, 80, ['🏆','🎉','⭐','✨','💥']); screenFlash('rgba(191,255,0,0.2)') }
         }
       }
